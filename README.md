@@ -16,6 +16,25 @@ This project uses Python to examine whether the number of days with PM2.5 above 
 After accounting for state and year effects, the analysis found no statistically significant association between PM2.5 exceedance days and asthma prevalence in the same year (p ≈ 0.73).
 
 ## Visualizations
+![Figure 1](figure_01.png)
+
+![Figure 2](figure_02.png)
+
+![Figure 3](figure_03.png)
+
+![Figure 4](figure_04.png)
+
+![Figure 5](figure_05.png)
+
+![Figure 6](figure_06.png)
+
+![Figure 9](figure_09.png)
+
+![Figure 10](figure_10.png)
+
+![Figure 11](figure_11.png)
+
+![Figure 12](figure_12.png)
 
 - **U.S. choropleth maps** show the geographic distribution of asthma prevalence and PM2.5 exceedance days by state.
 - **State-by-year heatmap** shows how asthma prevalence varied from 2019 to 2023.
