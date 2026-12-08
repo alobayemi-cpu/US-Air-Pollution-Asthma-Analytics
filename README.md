@@ -20,3 +20,16 @@ After accounting for state and year effects, the analysis found no statistically
 - **U.S. choropleth maps** show the geographic distribution of asthma prevalence and PM2.5 exceedance days by state.
 - **State-by-year heatmap** shows how asthma prevalence varied from 2019 to 2023.
 - **Scatterplot** shows the relationship between PM2.5 exceedance days and asthma prevalence across all 250 observations.
+## Key Findings
+
+| Measure | Result |
+| --- | ---: |
+| U.S. states included | 50 |
+| Study period | 2019–2023 |
+| State-year observations | 250 |
+| Two-way fixed-effects model, PM2.5 coefficient | ≈ 0.0022 |
+| Two-way fixed-effects model, p-value | ≈ 0.73 |
+
+After accounting for state and year effects, the analysis did not find a statistically significant association between PM2.5 and asthma prevalence in the same year.
+
+[View the full analysis and saved outputs](PM25_Asthma_State_Fixed_Effects_Analysis.ipynb)
